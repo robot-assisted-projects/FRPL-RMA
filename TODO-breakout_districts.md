@@ -1,6 +1,6 @@
 # Large breakout district TODO
 
-Last tracker update: **2026-10-14 10:50:52 America/Chicago**. GitHub account: **fine-fiddle**.
+Last tracker update: **2026-10-14 11:16:47 America/Chicago**. GitHub account: **fine-fiddle**.
 
 **Work scope: only the 66 first-tier large breakout districts listed below.** The saved size screen is at least 50,000 students and at least 30 potential pure grade schools or pure high schools. Exact original selection: `tier = main` and `scope = new_district_candidate` in the [planning extract](data/source/district-comparison-candidates.json), frozen at SHA-256 `0d59066af16650999ae170dec6330452d595f1f3da02633c8b110696dd8b1c10`. Completed districts stay in this table as the discovery shortlist shrinks.
 
@@ -20,11 +20,11 @@ Last tracker update: **2026-10-14 10:50:52 America/Chicago**. GitHub account: **
 | [NORTHSIDE ISD](docs/northside-district.md) | TX | 4833120 / TX-015915 | 2026-10-14 03:14:21 | Merged; counts/status held | 2026-10-14 05:42:30 |
 | [KATY ISD](docs/katy-district.md) | TX | 4825170 / TX-101914 | 2026-10-14 04:09:20 | Merged; counts/status held | 2026-10-14 06:43:06 |
 | Jefferson County | KY | 2102990 / KY-056275000 | — | Blocked by totals/weights and income definition | — |
-| [San Diego Unified](docs/san-diego-district.md) | CA | 0634320 / CA-3768338 | 2026-10-14 05:13:48 | Integrating verified models and intervals | — |
-| DeKalb County | GA | 1301740 / GA-644 | 2026-10-14 05:18:06 | Fixing audit provenance guard | — |
+| [San Diego Unified](docs/san-diego-district.md) | CA | 0634320 / CA-3768338 | 2026-10-14 05:13:48 | Fixing importer verification guard | — |
+| DeKalb County | GA | 1301740 / GA-644 | 2026-10-14 05:18:06 | Testing importer verification guard | — |
 | [School District No. 1 in the county of Denver and State of C](docs/denver-district.md) | CO | 0803360 / CO-0880 | 2026-10-14 06:34:12 | Source reviewed; numerical work next | — |
-| Prince William County Public Schools | VA | 5103130 / VA-075 | 2026-10-14 06:40:47 | Verifying original source/cohort | — |
-| PINELLAS | FL | 1201560 / FL-52 | — | Not yet started | — |
+| Prince William County Public Schools | VA | 5103130 / VA-075 | 2026-10-14 06:40:47 | Source reviewed; numerical work next | — |
+| PINELLAS | FL | 1201560 / FL-52 | 2026-10-14 10:56:00 | Verifying original source/cohort | — |
 | Fulton County | GA | 1302280 / GA-660 | — | Not yet started | — |
 | Alpine District | UT | 4900030 / UT-01 | — | Blocked by population/rate reconciliation | — |
 | PASCO | FL | 1201530 / FL-51 | — | Not yet started | — |
@@ -376,3 +376,7 @@ Duval local HTTP/browser verification passes **28 assertions**, completed **2026
 - **2026-10-14 07:17:35**: San Diego repaired numerical gate passes independent122630 original/model/interval checks/all423 deletions/12 selected60-digit cases/155 necessary rejections/three controls,18 final tests/identical builds. Only runtime metadata changed; all141 inputs/results/intervals and historicalsource3 remain exact. Normalized testing is now authorized; private/currentMain/static delivery remains gated. Denver source gate is independently accepted, with numerical work following San Diego normalization; DeKalb guard repair/PWindependent source review continue. Thirteen original66 finished /53 remain.
 
 - **2026-10-14 10:50:52**: A working-only saved milestone formatting check exposed two Denver whitespace lines and one San Diego extra final newline; root corrected them before any master delivery. San Diego AST/runtime/tests/artifact and two actual rebuild outputs remain exact. Denver changes only runtime-binding metadata;16 focused tests and two actual original rebuilds/offline/compile pass, pending narrow independent metadata signoff. No scientific values/readiness/finish dates changed.
+
+- **2026-10-14 10:56:00**: Started exact Pinellas `1201560 / FL-52` original-source/cohort audit, within the fixed66. Source/assessment/income/mask/attribution review remains required before any models or imports. San Diego normalized tests pass11 checks; final formatting-corrected extract pair is closing for independent private-integration work. Denver source metadata rebind passes independent77cef addendum with all scientific fields unchanged; DeKalb/PW independent reviews continue. Thirteen original66 finished /53 remain.
+
+- **2026-10-14 11:16:47**: San Diego private scientific review agrees on244368 fields/all143profiles286outcomes423 counted results/intervals, with both private imports repeatable and prior data preserved. A genuine-function helper substitution still bypasses the provisional importer, so actualMAIN stays held for a narrow direct-CodeType guard repair/final tests/refreeze. DeKalb numerical gate passes83965 checks/all309deletions/12 highprecision cases/157rejections/two controls; its normalizer fixes the same helper issue before finalfreeze. Prince William source gate passes264955 original/derived checks/168rejections/five controls,15tests/identical builds;82lower81members retain Sharon mask/64stale EDdisplays/threeprogramholds. Denver numerical draft396deletions agrees; Pinellas original discovery154directory/150native/131achievementrows is source-only, with no readiness. Thirteen original66 finished /53 remain.
